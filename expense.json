@@ -1,0 +1,74 @@
+{
+  "data": [
+    {
+      "id": "1",
+      "date": "2026-02-01",
+      "type": "income",
+      "amount": 80000,
+      "category": "salary"
+    },
+    {
+      "id": "2",
+      "date": "2026-02-02",
+      "type": "expense",
+      "amount": 2500,
+      "category": "food"
+    },
+    {
+      "id": "3",
+      "date": "2026-02-03",
+      "type": "expense",
+      "amount": 20000,
+      "category": "rent"
+    },
+    {
+      "id": "4",
+      "date": "2026-02-05",
+      "type": "expense",
+      "amount": 1500,
+      "category": "transportation"
+    },
+    {
+      "id": "5",
+      "date": "2026-02-08",
+      "type": "income",
+      "amount": 18000,
+      "category": "freelance"
+    },
+    {
+      "id": "6",
+      "date": "2026-02-10",
+      "type": "expense",
+      "amount": 3200,
+      "category": "entertainment"
+    },
+    {
+      "id": "7",
+      "date": "2026-02-12",
+      "type": "income",
+      "amount": 12000,
+      "category": "rental"
+    },
+    {
+      "id": "8",
+      "date": "2026-02-15",
+      "type": "expense",
+      "amount": 2800,
+      "category": "food"
+    },
+    {
+      "id": "9",
+      "date": "2026-02-18",
+      "type": "income",
+      "amount": 6000,
+      "category": "investment"
+    },
+    {
+      "id": "10",
+      "date": "2026-02-20",
+      "type": "expense",
+      "amount": 1000,
+      "category": "transportation"
+    }
+  ]
+}
